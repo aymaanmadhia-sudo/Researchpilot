@@ -1,0 +1,28 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Runtime data (SQLite DB, uploaded PDFs, FAISS indices)
+data/
+
+# Demo video intermediates (keep final mp4s)
+demo_assets/video/
+demo_assets/audio/
+demo_assets/thane_edit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log

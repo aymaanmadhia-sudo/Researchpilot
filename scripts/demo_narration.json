@@ -1,0 +1,42 @@
+{
+  "voice": "en-US-GuyNeural",
+  "rate": "+0%",
+  "scenes": [
+    {
+      "id": "intro",
+      "text": "Welcome to ResearchPilot — an AI-powered research workbench that helps students discover relevant papers, understand complex literature, compare methodologies, explore research gaps, and check whether a research idea is actually feasible."
+    },
+    {
+      "id": "profile",
+      "text": "First, the researcher profile. This demo loads a second-year engineering student — ten hours a week, a free Colab T4 GPU, and beginner-to-intermediate deep learning skills. Every recommendation in the app is personalized to this profile."
+    },
+    {
+      "id": "discover",
+      "text": "Next, paper discovery. The student searches for lightweight object detection. ResearchPilot queries OpenAlex, arXiv, and Semantic Scholar at the same time, then ranks the results by fit to the student's prerequisites — not just keyword relevance."
+    },
+    {
+      "id": "library",
+      "text": "Papers are ingested into a personal library — either uploaded PDFs or open-access papers found during discovery. Each PDF goes through a full pipeline: page-by-page text extraction, OCR fallback for scanned pages, academic section detection, semantic chunking, embeddings, and hybrid FAISS plus BM25 indexing."
+    },
+    {
+      "id": "reader",
+      "text": "The AI Paper Reader is the core feature. The student picks a processed paper and the PDF opens side by side with a chat assistant. Answers are grounded in the paper's own chunks with page-level citations — and each citation is verified by a natural language inference model, so the page reference can be trusted."
+    },
+    {
+      "id": "compare",
+      "text": "Compare Papers builds an eight-dimension matrix across up to five papers — covering architecture, datasets, metrics, and acknowledged limitations — with claims validated against the source text."
+    },
+    {
+      "id": "gaps",
+      "text": "The Research Gap Explorer clusters the limitations that authors themselves acknowledge, builds a knowledge graph, generates candidate research questions, and checks each one against live literature to filter out ideas that are already solved."
+    },
+    {
+      "id": "feasibility",
+      "text": "Finally, Feasibility takes a candidate idea and scores it transparently — knowledge fit, available weekly hours, and compute resources — then uses Gemini to write a tailored learning roadmap. This idea scores as achievable for our student."
+    },
+    {
+      "id": "outro",
+      "text": "ResearchPilot — from literature discovery all the way to a validated research plan. Thanks for watching."
+    }
+  ]
+}
